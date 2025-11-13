@@ -1,0 +1,211 @@
+/* ======== LAYOUT GERAL ======== */
+body {
+    background-color: #f6f8fb; /* Fundo claro, estilo corporativo */
+    color: #1B263B; /* Azul escuro, transmite confiança */
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 30px;
+    background-color: #0d1b2a;
+    color: #fff;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* espaço entre o logo e o nome */
+}
+
+header nav a {
+    color: #e0e1dd;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3;   
+}
+header nav a:hover {
+    color: #00b4d8;
+}
+
+
+
+/* HERO (SEÇAO PRINCIPAL )  */
+
+.conteudo-base h1 {
+    text-align: center; /* Centraliza o texto */
+    align-items: center;
+    padding: 10px 25px;
+    font-size: 2.2rem; /* Tamanho maior para destaque */
+    margin-top: 40px; /* Espaço acima */
+    letter-spacing: 1px; /* Leve espaçamento entre letras */
+}
+
+p{
+    font-size: 20px;
+    text-align: center;
+    margin-top: 40px;
+    justify-content: center;
+}
+
+
+
+.hero .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #cd11e6;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    background-color: #e20cb4;
+}
+
+/* ATALHOS */
+
+.atalhos {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.atalhos-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /*quebra em telas menores */
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    width: 260px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s;
+}
+
+.card :hover {
+    transform: scale(1.05); /* zoom suave no hover */
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+/* RODAPÉ */
+
+
+/* ==== CONTAINER GERAL DO FAQ ==== */
+.faq-container {
+  display: grid; /* Organiza os itens em uma grade vertical */
+  max-width: 700px; /* Limita a largura do bloco */
+  margin: 60px auto; /* Centraliza no meio da tela */
+  background: #ffffff; /* Fundo branco para contraste */
+  border-radius: 20px; /* Bordas arredondadas suaves */
+  padding: 15px; /* Espaçamento interno */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* Sombra leve para destaque */
+}
+
+/* ==== BLOCO DE PERGUNTA ==== */
+.faq-pergunta {
+  background-color: #0d1b2a; /* Azul escuro (cor primária Ice Bank) */
+  color: #ffffff; /* Texto branco */
+  font-weight: 600; /* Texto mais encorpado */
+  width: 100%; /* Ocupa toda a largura do container */
+  text-align: left; /* Texto alinhado à esquerda */
+  padding: 18px 22px; /* Espaçamento interno do botão */
+  margin-top: 12px; /* Espaço entre as perguntas */
+  border: none; /* Remove borda padrão do botão */
+  border-radius: 12px; /* Bordas arredondadas */
+  cursor: pointer; /* Cursor de mão ao passar por cima */
+  position: relative; /* Permite posicionar a seta */
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Efeito suave ao interagir */
+}
+
+/* Efeito visual ao passar o mouse */
+.faq-pergunta:hover {
+  background-color: #142d4c; /* Azul levemente mais claro */
+  transform: translateY(-1px); /* Pequeno levantamento visual */
+}
+
+/* ==== SETA INDICATIVA (ícone ▼ e ▲) ==== */
+.faq-pergunta::after {
+  content: "▼"; /* Ícone da seta para baixo */
+  position: absolute; /* Fixa a seta dentro do botão */
+  right: 20px; /* Distância da borda direita */
+  top: 50%; /* Centraliza verticalmente */
+  transform: translateY(-50%); /* Corrige alinhamento */
+  transition: transform 0.3s ease; /* Suaviza o giro */
+}
+
+/* Quando o botão está ativo (clicado) */
+.faq-pergunta.ativa {
+  background-color: #007bff; /* Azul vibrante quando ativo */
+}
+
+/* Gira a seta quando ativo */
+.faq-pergunta.ativa::after {
+  transform: translateY(-50%) rotate(180deg); /* Vira a seta para cima */
+}
+
+/* ==== BLOCO DE RESPOSTA ==== */
+.faq-resposta {
+  max-height: 0; /* Mantém a resposta escondida por padrão */
+  overflow: hidden; /* Oculta o conteúdo que ultrapassa o limite */
+  background-color: #eef3f8; /* Fundo cinza-claro para contraste */
+  color: #1b1b1b; /* Texto em cinza escuro */
+  border-left: 3px solid #007bff; /* Linha azul lateral para destaque */
+  border-radius: 0 0 10px 10px; /* Bordas inferiores arredondadas */
+  margin-top: 2px; /* Pequeno espaçamento abaixo da pergunta */
+  padding: 0 20px; /* Padding lateral (zero no topo enquanto fechado) */
+  line-height: 1.6; /* Espaçamento confortável entre linhas */
+  transition: all 0.4s ease; /* Transição suave na abertura */
+  font-size: 15px; /* Tamanho de texto padrão */
+}
+
+/* Quando a pergunta estiver ativa, a resposta expande */
+.faq-pergunta.ativa + .faq-resposta {
+  max-height: 800px; /* Abre o suficiente para textos grandes */
+  padding: 18px 20px; /* Adiciona espaçamento interno */
+  background-color: #f8fbff; /* Leve tom azul claro quando aberta */
+  box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.05); /* Sombrinha interna */
+}
+
+/* ==== AJUSTES RESPONSIVOS ==== */
+@media (max-width: 600px) {
+  .faq-container {
+    max-width: 90%; /* Reduz largura em telas pequenas */
+    padding: 20px; /* Ajusta espaçamento interno */
+  }
+
+  .faq-pergunta {
+    font-size: 14px; /* Texto menor para mobile */
+    padding: 14px 18px; /* Ajusta espaço */
+  }
+
+  .faq-resposta {
+    font-size: 14px; /* Texto menor e mais legível em mobile */
+  }
+}
+
+
+footer {
+    background-color: #0d1b2a;
+    color: #e0e1dd;
+    text-align: center;
+    padding: 1px;
+    margin-top: 0;
+}

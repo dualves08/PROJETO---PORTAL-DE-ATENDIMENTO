@@ -1,0 +1,185 @@
+/* ======== LAYOUT GERAL ======== */
+html, body {
+    background-color: #f6f8fb; /* Fundo claro, estilo corporativo */
+    color: #1B263B; /* Azul escuro, transmite confiança */
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; /* Adicionado fonte básica para padronizar */
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #0d1b2a; /* Cor de fundo escura do cabeçalho */
+    color: #fff;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* espaço entre o logo e o nome */
+}
+
+header nav a {
+    color: #e0e1dd; /* Cor clara para os links */
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s; /* Corrigido para 's' (seconds) */
+}
+header nav a:hover {
+    color: #00b4d8; /* Cor de destaque no hover (azul claro) */
+}
+
+
+/* ======== FORMULÁRIO DE TICKET (Melhorias para estética e centralização) ======== */
+
+main .container {
+    /* Centraliza o formulário e define uma largura máxima razoável */
+    max-width: 600px; 
+    margin: 40px auto; /* Centraliza horizontalmente e adiciona margem superior/inferior */
+    background: #fff;
+    padding: 30px;
+    /* Alterado de 50% para um valor comum, para ter bordas arredondadas sutis */
+    border-radius: 10px; 
+    /* Ajustei a sombra para melhor visualização */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+}
+
+.form-ticket label {
+    /* Removido o border-radius: 50% que não faz sentido aqui */
+    display: block; /* Garante que a label ocupe sua própria linha */
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px; /* Adiciona um pequeno espaço entre label e campo */
+    color: #1B263B; /* Garante que a label tenha uma cor escura e legível */
+}
+
+.form-ticket input, .form-ticket textarea {
+    width: 100%;
+    padding: 12px; /* Aumentado um pouco o padding para campos maiores */
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 0; /* Removido a margem top desnecessária, já que a label tem margem inferior */
+    box-sizing: border-box; /* Garante que padding e border não aumentem a largura total */
+    font-size: 1em;
+}
+
+.form-ticket textarea {
+    resize: vertical; /* Permite redimensionar apenas verticalmente para não quebrar o layout */
+}
+
+
+.btn-enviar {
+    display: inline-block;
+    background-color: #0077B6; /* Azul corporativo */
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #005f8f; /* Um azul um pouco mais escuro no hover */
+}
+
+.alerta-sucesso {
+    background-color: #d4edda; /* Fundo verde claro */
+    color: #155724; /* Texto verde escuro */
+    padding: 15px; /* Aumentei um pouco o padding */
+    border-radius: 5px;
+    margin-bottom: 20px; /* Aumentei a margem inferior */
+    border: 1px solid #c3e6cb; /* Adicionado uma borda sutil */
+}
+
+
+/* ATALHOS (Seções não diretamente relacionadas ao formulário, mantidas) */
+
+.atalhos {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.atalhos-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /*quebra em telas menores */
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.card {
+    width: 260px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s;
+}
+
+.card:hover { /* Corrigida a sintaxe para o hover */
+    transform: scale(1.05); /* zoom suave no hover */
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+
+/* ======== SUGESTÕES DE ARTIGOS (Seções não diretamente relacionadas ao formulário, mantidas) ======== */
+.caixa-sugestoes {
+    background: #f8f9fa;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 10px;
+    padding: 10px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.titulo-sugestoes {
+    font-weight: bold;
+    color: #0077B6;
+    margin-bottom: 10px;
+}
+
+.artigo-sugestao {
+    background: #fff;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-left: 4px solid #0077B6;
+    transition: background 0.3s;
+}
+
+.artigo-sugestao:hover {
+    background: #e9f5ff;
+    cursor: pointer;
+}
+
+.nenhum-artigo {
+    color: #777;
+    font-style: italic;
+}
+
+
+/* ======== RODAPÉ (FOOTER) - Ajuste: Removida a posição 'fixed' ======== */
+footer {
+    width: 100%; /* ocupa toda a largura */
+    background-color: #0b1a2a; /* mesma cor que usa no site */
+    color: white; /* texto branco */
+    text-align: center;
+    padding: 8px 0; /* espaçamento interno */
+    font-size: 14px;
+    /* Removido o 'position: fixed' para que o rodapé apareça após o conteúdo principal */
+}
